@@ -121,7 +121,7 @@
             "lane": 4,
             "map": "T3",
             "current_map": "T3",
-            "load": true,
+            "load": false,
             "prep": true,
             "tool_loaded": false,
             "loaded_to_hub": true,
@@ -142,9 +142,9 @@
             "extruder_temp": 0,
             "bed_temp": 0,
             "runout_lane": null,
-            "filament_status": "Ready",
-            "filament_status_led": "#00cc00",
-            "status": "None",
+            "filament_status": "Prep",
+            "filament_status_led": "#ffffff",
+            "status": "Ejecting",
             "dist_hub": 137.26,
             "td1_data": {}
         }
