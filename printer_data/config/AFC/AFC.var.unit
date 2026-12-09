@@ -70,7 +70,7 @@
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00cc00",
-            "status": "None",
+            "status": "Loaded",
             "dist_hub": 96.9,
             "td1_data": {}
         },
@@ -107,7 +107,7 @@
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00cc00",
-            "status": "None",
+            "status": "Loaded",
             "dist_hub": 99.24,
             "td1_data": {}
         },
@@ -139,8 +139,8 @@
             "color_mode": "",
             "filament_id": "",
             "weight": 0,
-            "extruder_temp": null,
-            "bed_temp": null,
+            "extruder_temp": 0,
+            "bed_temp": 0,
             "runout_lane": null,
             "filament_status": "Not Ready",
             "filament_status_led": "#ff0000",
